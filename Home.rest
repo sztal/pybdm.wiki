@@ -2,7 +2,7 @@
 PyBDM: Python interface to the *Block Decomposition Method*
 ============================================================
 
-The *Block Decomposition Method* (BDM) approximates algorithmic complexity of a dataset of arbitrary size, that is, the length of the shortest computer program that generates it. This is not trivial as algorithmic complexity is not a computable quantity in a general case and estimation of algorithmic complexity of a dataset can be very useful as it points to mechanistic connections between elements of a system, even such that do not yield any regular statistical patterns that can be captured with more traditional tools based on probability theory and information theory.
+The *Block Decomposition Method* (BDM) approximates algorithmic complexity of a dataset of arbitrary size, that is, the length of the shortest computer program that generates it. This is not trivial as algorithmic complexity is not a computable quantity in the general case and estimation of algorithmic complexity of a dataset can be very useful as it points to mechanistic connections between elements of a system, even such that do not yield any regular statistical patterns that can be captured with more traditional tools based on probability theory and information theory.
 
 BDM and the necessary parts of the algorithmic information theory it is based on are described in
 `this paper <https://www.mdpi.com/1099-4300/20/8/605>`__.
