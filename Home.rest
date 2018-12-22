@@ -1,0 +1,39 @@
+============================================================
+PyBDM: Python interface to the *Block Decomposition Method*
+============================================================
+
+The *Block Decomposition Method* (BDM) approximates algorithmic complexity of a dataset of arbitrary size, that is, the length of the shortest computer program that generates it. This is not trivial as algorithmic complexity is not a computable quantity in a general case and estimation of algorithmic complexity of a dataset can be very useful as it points to mechanistic connections between elements of a system, even such that do not yield any regular statistical patterns that can be captured with more traditional tools based on probability theory and information theory.
+
+BDM and the necessary parts of the algorithmic information theory it is based on are described in
+`this paper <https://www.mdpi.com/1099-4300/20/8/605>`__.
+
+The architecture and the usage of the ``PyBDM`` package are described in the ``README`` file and dedicated Wiki pages (that may not exist yet). The rest of this page presents a non-exhaustive list of already published research that utilize the BDM or similar techniques based on algorithmic information theory broken down into several general categories.
+
+
+Foundations of complexity and applications to systems science and dynamical systems
+===================================================================================
+* `Input–output maps are strongly biased towards simple outputs <https://www.nature.com/article/s41467-018-03101-6>`__
+* `A constructive approach to the epistemological problem of emergence in complex systems <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0206489>`__
+* `Algorithmic Entropy and Landauer’s Principle Link Microscopic System Behaviour to the Thermodynamic Entropy <https://www.mdpi.com/1099-4300/20/10/798>`__
+* `Improving Entropy Estimates of Complex Network Topology for the Characterization of Coupling in Dynamical Systems <https://www.mdpi.com/1099-4300/20/11/891>`__
+* `An Economy Viewed as a Far-from-Equilibrium System from the Perspective of Algorithmic Information Theory <https://www.mdpi.com/1099-4300/20/4/228>`__
+
+
+Cognition, psychology, consciousness, language and neuroscience
+===============================================================
+* `Using Algorithmic Complexity to Differentiate Cognitive States in fMRI <https://link.springer.com/chapter/10.1007/978-3-030-05414-4_53>`__
+* `Bayesian validation of grammar productions for the language of thought <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0200420>`__
+
+
+Biology, DNA, evolution, genomics, behaviour, cancer research, boolean and genetic networks
+===========================================================================================
+* `Trans-algorithmic nature of learning in biological systems <https://link.springer.com/article/10.1007/s00422-018-0757-y>`__
+* `Symmetry and symmetry breaking in cancer: a foundational approach to the cancer problem <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837760/>`__
+
+
+Graphs and networks
+===================
+* `Improving Entropy Estimates of Complex Network Topology for the Characterization of Coupling in Dynamical Systems <https://www.mdpi.com/1099-4300/20/11/891>`__
+* `New Deterministic Model of Evolving Trinomial Networks <https://link.springer.com/chapter/10.1007/978-3-030-05411-3_45>`__
+* `On Measuring the Complexity of Networks: Kolmogorov Complexity versus Entropy <https://www.hindawi.com/journals/complexity/2017/3250301/abs/>`__
+* `Spacetime Computing: Towards Algorithmic Causal Sets with Special-Relativistic Properties <https://link.springer.com/chapter/10.1007/978-3-319-33924-5_12>`__
